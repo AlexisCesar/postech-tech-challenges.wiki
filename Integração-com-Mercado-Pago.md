@@ -4,8 +4,9 @@ Abaixo estão detalhados os requisitos para que a integração com o Mercado Pag
 - Criar conta no Mercado Pago;
 - Criar uma aplicação para integração pelo portal [Mercado Pago Developers](https://www.mercadopago.com.br/developers), no modelo QR Code Dinâmico (documentação em [https://www.mercadopago.com.br/developers/pt/docs/qr-code/integration-configuration/qr-dynamic/integration]();
 - Criar contas de teste (comprador e vendedor) dentro da aplicação criada no Mercado Pago Developers;
+
 - Entrar no Mercado Pago Developers utilizando a conta de teste de vendedor e a partir dela criar uma nova aplicação de integração no modelo QR Code Dinâmico (ℹ neste momento você não deve mais estar logado na sua conta principal do Mercado Pago, e sim na de teste);
-- Criar uma [loja e um ponto de venda (POS)](https://www.mercadopago.com.br/developers/pt/docs/qr-code/stores-pos/stores-and-pos) através dos endpoints disponibilizados pelo Mercado Pago;
+- Criar uma [loja e um ponto de venda (POS)](https://www.mercadopago.com.br/developers/pt/docs/qr-code/stores-pos/stores-and-pos) através dos endpoints disponibilizados pelo Mercado Pago (utilizar a Access Key de testes nas credenciais da integração);
 - Anotar o external_pos_id (usaremos isso no nosso sistema);
 - Anotar a Access Key de produção (mesmo para testes) da integração criada na conta de teste de vendedor;
 - Anotar o USER_ID que pode ser encontrado na página inicial da integração no Mercado Pago Developers;
